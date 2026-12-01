@@ -1,22 +1,52 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T05:07:34+00:00",
-  "validUntil": "2026-12-07T05:07:34+00:00",
+  "generatedAt": "2026-12-01T05:07:36+00:00",
+  "validUntil": "2026-12-08T05:07:36+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "db6457f202cb29d2b0cc4dd889ef00cd2f6379620dfa8951e7c3ad1a84968d48",
-  "extractSha256": "6b48396a01a7a901d7c16333d0e4c66591a2c4f9c06dfa6ca7eadb162f93688e",
+  "sourceSha256": "62bc97c878db83658e9376323841ce4f3fdae696e8fb81c21aa486aa2be7a7c0",
+  "extractSha256": "c1ee4767c483982bd9f3935bb492b4d89e11717159eff2cba8e896465f0cc6d4",
   "defects": [
     {
-      "id": "72332b5cd035",
+      "id": "9131f59ebc2a",
       "severity": "warning",
-      "station": 110,
-      "name": "Granestausee"
+      "station": 55,
+      "name": "Wüstung Selkenfelde"
+    },
+    {
+      "id": "5dc87738a749",
+      "severity": "warning",
+      "station": 145,
+      "name": "Schmidts-Denkmal"
+    },
+    {
+      "id": "2ebc6afb1e29",
+      "severity": "warning",
+      "station": 147,
+      "name": "Eleonorenblick"
     },
     {
       "id": "47f709a9fee0",
       "severity": "warning",
       "station": 151,
       "name": "Ruine Scharzfels"
+    },
+    {
+      "id": "c18bbefa6549",
+      "severity": "warning",
+      "station": 168,
+      "name": "Dreieckiger Pfahl"
+    },
+    {
+      "id": "dfccbc26e852",
+      "severity": "warning",
+      "station": 190,
+      "name": "Bergrat-Müller-Teich"
+    },
+    {
+      "id": "03fb54c2b3c1",
+      "severity": "warning",
+      "station": 206,
+      "name": "Hahnestein"
     }
   ],
   "notices": [
@@ -64,11 +94,6 @@
     }
   ],
   "closures": [
-    {
-      "id": "6dc5f61adfaf",
-      "severity": "critical",
-      "title": "Brandberg"
-    },
     {
       "id": "d5a7fdf4b300",
       "severity": "critical",
