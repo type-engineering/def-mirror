@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T05:07:36+00:00",
-  "validUntil": "2026-12-08T05:07:36+00:00",
+  "generatedAt": "2026-12-02T03:41:30+00:00",
+  "validUntil": "2026-12-09T03:41:30+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "62bc97c878db83658e9376323841ce4f3fdae696e8fb81c21aa486aa2be7a7c0",
+  "sourceSha256": "0afc179a65ea1329f12dc4c4ca3947830e71fa2f6070fdf4107f52a8ff89ef9a",
   "extractSha256": "c1ee4767c483982bd9f3935bb492b4d89e11717159eff2cba8e896465f0cc6d4",
   "defects": [
     {
