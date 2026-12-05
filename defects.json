@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T05:07:30+00:00",
-  "validUntil": "2026-12-11T05:07:30+00:00",
+  "generatedAt": "2026-12-05T05:07:34+00:00",
+  "validUntil": "2026-12-12T05:07:34+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "bba5a21b73a8f84f084c5cc8b657520824aed3706e143301b028f067c6ea22a7",
-  "extractSha256": "c1ee4767c483982bd9f3935bb492b4d89e11717159eff2cba8e896465f0cc6d4",
+  "sourceSha256": "e17d67f3ce184bcfd28b0591bef035ed5ff7633a895203f00c1f929bbf7f4bff",
+  "extractSha256": "cf628d51381523b2052ce493b58f546db8e85ed35411a2eb66526d1b1b06b7c9",
   "defects": [
     {
       "id": "9131f59ebc2a",
@@ -23,24 +23,6 @@
       "severity": "warning",
       "station": 147,
       "name": "Eleonorenblick"
-    },
-    {
-      "id": "47f709a9fee0",
-      "severity": "warning",
-      "station": 151,
-      "name": "Ruine Scharzfels"
-    },
-    {
-      "id": "c18bbefa6549",
-      "severity": "warning",
-      "station": 168,
-      "name": "Dreieckiger Pfahl"
-    },
-    {
-      "id": "dfccbc26e852",
-      "severity": "warning",
-      "station": 190,
-      "name": "Bergrat-Müller-Teich"
     },
     {
       "id": "03fb54c2b3c1",
