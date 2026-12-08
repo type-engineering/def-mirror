@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T05:07:32+00:00",
-  "validUntil": "2026-12-14T05:07:32+00:00",
+  "generatedAt": "2026-12-08T05:07:38+00:00",
+  "validUntil": "2026-12-15T05:07:38+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "1a3c9ca814ecb0fba1171ea6e24e8c6b85e2d2c1087a4e612937d2db29d71f92",
-  "extractSha256": "cf628d51381523b2052ce493b58f546db8e85ed35411a2eb66526d1b1b06b7c9",
+  "sourceSha256": "f9eb9ec47cc84cc478df329a76092d6ef89e6c0e72250ac0955576803c94d0a5",
+  "extractSha256": "c8c95c45036e05b6bafa21edf1483061737d7a32bab01a227eaad88b993c9da2",
   "defects": [
     {
       "id": "9131f59ebc2a",
@@ -13,22 +13,16 @@
       "name": "Wüstung Selkenfelde"
     },
     {
-      "id": "5dc87738a749",
+      "id": "dfccbc26e852",
       "severity": "warning",
-      "station": 145,
-      "name": "Schmidts-Denkmal"
+      "station": 190,
+      "name": "Bergrat-Müller-Teich"
     },
     {
-      "id": "2ebc6afb1e29",
+      "id": "cc9b972ac36e",
       "severity": "warning",
-      "station": 147,
-      "name": "Eleonorenblick"
-    },
-    {
-      "id": "03fb54c2b3c1",
-      "severity": "warning",
-      "station": 206,
-      "name": "Hahnestein"
+      "station": 204,
+      "name": "Selkesicht"
     }
   ],
   "notices": [
