@@ -1,23 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T05:07:38+00:00",
-  "validUntil": "2026-12-15T05:07:38+00:00",
+  "generatedAt": "2026-12-09T05:07:40+00:00",
+  "validUntil": "2026-12-16T05:07:40+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "f9eb9ec47cc84cc478df329a76092d6ef89e6c0e72250ac0955576803c94d0a5",
-  "extractSha256": "c8c95c45036e05b6bafa21edf1483061737d7a32bab01a227eaad88b993c9da2",
+  "sourceSha256": "00cac97cb1698b9d89ba85f8a4e86978d93fb88ddfb4383229bb6d6d5f23ea3d",
+  "extractSha256": "1cbba538e56d39dff32e3b05cec911cb56638a59a0273e20f8fe6f0d4439b968",
   "defects": [
-    {
-      "id": "9131f59ebc2a",
-      "severity": "warning",
-      "station": 55,
-      "name": "Wüstung Selkenfelde"
-    },
-    {
-      "id": "dfccbc26e852",
-      "severity": "warning",
-      "station": 190,
-      "name": "Bergrat-Müller-Teich"
-    },
     {
       "id": "cc9b972ac36e",
       "severity": "warning",
