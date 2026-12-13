@@ -1,18 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T00:13:15+00:00",
-  "validUntil": "2026-12-17T00:13:15+00:00",
+  "generatedAt": "2026-12-13T19:48:56+00:00",
+  "validUntil": "2026-12-20T19:48:56+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "96c2c3d5e1e8b152c99b5146af69b820c62ec7e049e8e3050dba7d0fed555c34",
-  "extractSha256": "1cbba538e56d39dff32e3b05cec911cb56638a59a0273e20f8fe6f0d4439b968",
-  "defects": [
-    {
-      "id": "cc9b972ac36e",
-      "severity": "warning",
-      "station": 204,
-      "name": "Selkesicht"
-    }
-  ],
+  "sourceSha256": "141828554ade35c40e14f7dd0eaeaaad8ec1b7e1baba7990f8a655056b452e18",
+  "extractSha256": "0288166fb30cbf54215a4aec2533e707c9838d0fde590a017d3076a03df34e1d",
+  "defects": [],
   "notices": [
     {
       "id": "12e85595d773",
