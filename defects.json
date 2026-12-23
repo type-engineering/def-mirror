@@ -1,11 +1,24 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T05:07:43+00:00",
-  "validUntil": "2026-12-29T05:07:43+00:00",
+  "generatedAt": "2026-12-23T05:07:43+00:00",
+  "validUntil": "2026-12-30T05:07:43+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "6bec3b44f918d7a1f80d2d723f6643cad4769b3fa95381bec1cc2a8ccbc57888",
-  "extractSha256": "0288166fb30cbf54215a4aec2533e707c9838d0fde590a017d3076a03df34e1d",
-  "defects": [],
+  "sourceSha256": "2f0cf73461958624b23c8d919d4e4f075351ec4ac2dcba9458dfaa134fdd7b7b",
+  "extractSha256": "25f50451d45c2e150face318cbcc976d8be2c309504b6d2221146b95ecc48936",
+  "defects": [
+    {
+      "id": "048a758ac0c3",
+      "severity": "warning",
+      "station": 198,
+      "name": "Glockensteine"
+    },
+    {
+      "id": "7f3aa0de277f",
+      "severity": "warning",
+      "station": 212,
+      "name": "An der Queste"
+    }
+  ],
   "notices": [
     {
       "id": "12e85595d773",
