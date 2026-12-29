@@ -1,16 +1,70 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T05:07:50+00:00",
-  "validUntil": "2027-01-04T05:07:50+00:00",
+  "generatedAt": "2026-12-29T05:08:02+00:00",
+  "validUntil": "2027-01-05T05:08:02+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "ea9b603727b318b480e7e5ebd1bae68f6604a8420a3ac70e0af521f41975c78e",
-  "extractSha256": "25f50451d45c2e150face318cbcc976d8be2c309504b6d2221146b95ecc48936",
+  "sourceSha256": "62bef3d3c18683781eb0c8eed7329a19afad3b6d80345cc85ca8a1ce367db999",
+  "extractSha256": "39c8425dc9308f6e6a8b3da8ed825222f650484d61de1f7f2b0ebd4ea48ae075",
   "defects": [
+    {
+      "id": "24393232aef9",
+      "severity": "warning",
+      "station": 24,
+      "name": "Wolfsklippe"
+    },
+    {
+      "id": "4596c1807d48",
+      "severity": "warning",
+      "station": 32,
+      "name": "Gasthaus Christianental"
+    },
+    {
+      "id": "4b5a5132a756",
+      "severity": "warning",
+      "station": 35,
+      "name": "Armeleuteberg"
+    },
+    {
+      "id": "1e3d47fadf53",
+      "severity": "warning",
+      "station": 89,
+      "name": "Schornsteinberg"
+    },
+    {
+      "id": "4b7e44c2761c",
+      "severity": "warning",
+      "station": 98,
+      "name": "Burgruine Hohnstein"
+    },
+    {
+      "id": "4903f397d22d",
+      "severity": "warning",
+      "station": 100,
+      "name": "Ebersburg"
+    },
+    {
+      "id": "e53f46e1f5c8",
+      "severity": "warning",
+      "station": 127,
+      "name": "Weppner Hütte, Jägersbleeker Teich"
+    },
     {
       "id": "048a758ac0c3",
       "severity": "warning",
       "station": 198,
       "name": "Glockensteine"
+    },
+    {
+      "id": "b3d8899ac31a",
+      "severity": "warning",
+      "station": 200,
+      "name": "Burg Falkenstein (Stempelgummi lose)"
+    },
+    {
+      "id": "89caa954c8cc",
+      "severity": "warning",
+      "station": 206,
+      "name": "Molktewarte (Stempelgummi lose)"
     },
     {
       "id": "7f3aa0de277f",
@@ -78,6 +132,16 @@
       "id": "0182ea8405c1",
       "severity": "critical",
       "title": "Karstwanderweg – Papenberg entfällt!"
+    },
+    {
+      "id": "ebac7b809e45",
+      "severity": "critical",
+      "title": "Harzer Höhenvieh"
+    },
+    {
+      "id": "32256156f58c",
+      "severity": "critical",
+      "title": "Löwenzahn-Entdecker-Pfad"
     },
     {
       "id": "5ee7a6edfe63",
