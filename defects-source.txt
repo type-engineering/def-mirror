@@ -2,9 +2,8 @@ ACHTUNG! Ab 1. Januar 2025 versetzen wir unsere numerische Stempelstelle Nummer 
 HWN 24 Wolfsklippe
 HWN 32 Gasthaus Christianental
 HWN 35 Armeleuteberg
-HWN 89 Schornsteinberg
 HWN 98 Burgruine Hohnstein
-HWN 100 Ebersburg
+HWN 124 Köte am Heidestieg
 HWN 127 Weppner Hütte, Jägersbleeker Teich
 HWN 198 Glockensteine
 HWN 200 Burg Falkenstein (Stempelgummi lose)

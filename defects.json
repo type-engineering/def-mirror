@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T05:07:42+00:00",
-  "validUntil": "2027-01-06T05:07:42+00:00",
+  "generatedAt": "2026-12-31T05:07:44+00:00",
+  "validUntil": "2027-01-07T05:07:44+00:00",
   "source": "https://www.harzer-wandernadel.de/defektmeldungen/",
-  "sourceSha256": "e36db5798d3b46ad454a767e69c55d54114f26a03052356df4eb9bfc1c3aee5e",
-  "extractSha256": "39c8425dc9308f6e6a8b3da8ed825222f650484d61de1f7f2b0ebd4ea48ae075",
+  "sourceSha256": "755d063b6e3d04ddb673ffdbcb024baca2320d874cbe03d0a49f2c11f717157f",
+  "extractSha256": "3e9e9ebc4c331c73ce058b9b5f78848561ec1e2aa526718c35b6c6c1642b2133",
   "defects": [
     {
       "id": "24393232aef9",
@@ -25,22 +25,16 @@
       "name": "Armeleuteberg"
     },
     {
-      "id": "1e3d47fadf53",
-      "severity": "warning",
-      "station": 89,
-      "name": "Schornsteinberg"
-    },
-    {
       "id": "4b7e44c2761c",
       "severity": "warning",
       "station": 98,
       "name": "Burgruine Hohnstein"
     },
     {
-      "id": "4903f397d22d",
+      "id": "b6c7528e7f47",
       "severity": "warning",
-      "station": 100,
-      "name": "Ebersburg"
+      "station": 124,
+      "name": "Köte am Heidestieg"
     },
     {
       "id": "e53f46e1f5c8",
